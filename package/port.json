@@ -1,0 +1,35 @@
+{
+    "attr": {
+        "arch": [
+            "aarch64"
+        ],
+        "desc": "Crash Team Racing v1.5 BYOF (25-12-2026), port nativo desde la descompilacion CTR Fusion. Probado en RG40XX H/Knulli: estable ~30 fps a 2X con pgxp_textures=0, textos en castellano y voces ES opcionales desde tu disco PAL. BYOF disco NTSC-U 926 BIN raw en ctr/gamedata/ctr-u.bin. Coop pantalla partida 1-4 previsto, mando extra/HDMI/ROCKNIX sin verificar. GPL-3.0.",
+        "genres": [
+            "racing"
+        ],
+        "image": {
+            "covers": [
+                "cover.png"
+            ],
+            "screenshot": "screenshot.png",
+            "thumbnail": null,
+            "video": null
+        },
+        "inst": "BYOF: copia tu disco NTSC-U 926 a ports/ctr/gamedata/ctr-u.bin y el zip a autoinstall.",
+        "porter": [
+            "Smok"
+        ],
+        "reqs": [],
+        "rtr": true,
+        "runtime": null,
+        "title": "Crash Team Racing",
+        "exp": false
+    },
+    "items": [
+        "CrashTeamRacing.sh",
+        "ctr"
+    ],
+    "items_opt": null,
+    "name": "ctr-v1.5.zip",
+    "version": 4
+}

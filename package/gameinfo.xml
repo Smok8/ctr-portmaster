@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./CrashTeamRacing.sh</path>
+    <name>Crash Team Racing</name>
+    <desc>Crash Team Racing nativo desde la descompilacion (CTR Fusion), BYOF. Probado en RG40XX H/Knulli v1.5: ~30 fps a 2X, textos en castellano, voces PAL opcionales, menu Select con SHOW FPS. Copia tu disco NTSC-U 926 BIN raw a ctr/gamedata/ctr-u.bin. Coop local 1-4 pantalla partida previsto.</desc>
+    <releasedate>19990930T000000</releasedate>
+    <developer>Naughty Dog / CTR Fusion</developer>
+    <publisher>Sony</publisher>
+    <genre>Racing</genre>
+    <players>1-4</players>
+    <image>./ctr/cover.png</image>
+  </game>
+</gameList>
